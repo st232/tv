@@ -119,5 +119,82 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="Музыкальные", Первый Музыкальный
 http://hz1.teleport.cc/HLS/HD.m3u8
+
+
+
+
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="history-ru" tvg-logo="https://img.caribo.net/picons/ru/history_hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",History HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/history-hd/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="h2" tvg-logo="https://img.caribo.net/picons/upl/7/h2.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",History 2 HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/h2/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="viasat-history" tvg-logo="https://img.caribo.net/picons/ru/viasathistory.ru.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",viju History
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/viasat-history/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="viasat-nature-history-hd" tvg-logo="https://img.caribo.net/picons/ru/viasat-nature-history-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",viju+ Planet HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/viasat-nature-history-hd/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="viasat-nature" tvg-logo="https://img.caribo.net/picons/ru/viasatnature.ru.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",viju Nature
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/viasat-nature/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="viasat-explore" tvg-logo="https://img.caribo.net/picons/ru/viasatexplore.ru.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",viju Explore
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/viasat-explore/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="national-geographic" tvg-logo="https://img.caribo.net/picons/ru/national-geographic-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",National Geographic HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/national-geographicHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="national-geographic" tvg-logo="https://img.caribo.net/picons/ru/natgeo.ru.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",National Geographic
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/national-geographic/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="animal-planet" tvg-logo="https://img.caribo.net/picons/upl/animal-planetHD.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Animal Planet HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/animal-planetHD/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="discovery-channel" tvg-logo="https://img.caribo.net/picons/upl/discovery-channelHD.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Discovery Channel
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/discovery-channelHD/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="tlc" tvg-logo="https://img.caribo.net/picons/upl/tlcHD.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",TLC HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/tlcHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="travel-adventure" tvg-logo="https://img.caribo.net/picons/upl/travel-adventureHD.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Travel+Adventure HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/travel-adventureHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="travel-adventure" tvg-logo="https://img.caribo.net/picons/ru/travel-adventure.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Travel+Adventure
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/travel-adventure/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="quadro4k" tvg-logo="https://img.caribo.net/picons/upl/quadro.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Квадро
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/quadro/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="rtg-tv" tvg-logo="https://img.caribo.net/picons/ru/RTG_hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",RTG HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/rtg-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="moya-planeta" tvg-logo="https://img.caribo.net/picons/ru/planeta-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Моя планета HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/planeta-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="moya-planeta" tvg-logo="https://img.caribo.net/picons/ru/moya-planeta.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Моя планета
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/moya-planeta/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="eureka-hd" tvg-logo="https://img.caribo.net/picons/ru/eureka-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Первый космический
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/eureka-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="otkryty-mir" tvg-logo="https://img.caribo.net/picons/ru/morskoy.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Открытый мир
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/morskoy/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="prikluchenia-hd" tvg-logo="https://img.caribo.net/picons/ru/priklhd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Приключения HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/prikluchenia-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="bobior" tvg-logo="https://img.caribo.net/picons/ru/bober.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Бобёр
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/bobior/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="v-mire-zhivotnyx-hd" tvg-logo="https://img.caribo.net/picons/ru/v-mire-zhivotnyx.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",В мире животных HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/v-mire-zhivotnyx-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="oxotnik-i-rybolov-hd" tvg-logo="https://img.caribo.net/picons/ru/ohotnikribolov.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Охотник и рыболов HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/oxotnik-i-rybolov-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="oxota-i-rybalka" tvg-logo="https://img.caribo.net/picons/ru/ohotaribalka.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Охота и рыбалка
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/oxota-i-rybalka/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="dikiy" tvg-logo="https://img.caribo.net/picons/ru/dikiy.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Дикий
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/dikiy/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="dikaya-oxota-hd" tvg-logo="https://img.caribo.net/picons/ru/dikaya-oxota-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Дикая охота HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/dikaya-oxota-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="dikaya-rybalka-hd" tvg-logo="https://img.caribo.net/picons/ru/dikaya-rybalka-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Дикая рыбалка HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/dikaya-rybalka-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="avto-plus" tvg-logo="https://img.caribo.net/picons/ru/avto-plus.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Авто Плюс
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/avto-plus/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="avto24" tvg-logo="https://img.caribo.net/picons/ru/avto24.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Авто 24
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/avto24/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="drive" tvg-logo="https://img.caribo.net/picons/ru/drive.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Драйв
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/drive/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="arsenaltv" tvg-logo="https://img.caribo.net/picons/ru/arsenal.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Арсенал HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/arsenal/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="nauka-20" tvg-logo="https://img.caribo.net/picons/ru/nauka-20.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Наука
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/nauka-20/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ntv-pravo" tvg-logo="https://img.caribo.net/picons/ru/ntv-pravo.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",НТВ Право
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/ntv-pravo/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ntv-style" tvg-logo="https://img.caribo.net/picons/ru/ntv-style.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",НТВ Стиль
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/ntv-style/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="food-network" tvg-logo="https://img.caribo.net/picons/ru/food-network.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Food Network HD
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/food-networkHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="eda-hd" tvg-logo="https://img.caribo.net/picons/ru/eda-hd.png" group-title="Познавательные" group-logo="https://img.caribo.net/picons/groups/7.png",Food Time
+https://pr.gazoni1.com/live/s.294671.d4f458cd81962fadfe763f91f590d8903/eda-hd/video.m3u8
+
 #EXTINF:-1 group-title="Музыкальные", Шансон-ТВ 
 http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
